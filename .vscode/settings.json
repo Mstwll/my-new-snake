@@ -1,0 +1,4 @@
+{"pylint.args": [
+    "--extension-pkg-whitelist=pygame"
+]
+}
