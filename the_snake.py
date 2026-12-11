@@ -51,6 +51,7 @@ class GameObject:
 
     def draw(self):
         """Отрисовывает объект. Переопределяется в дочерних классах."""
+        pass
 
 
 class Apple(GameObject):
